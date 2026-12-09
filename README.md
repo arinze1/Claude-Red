@@ -25,9 +25,8 @@
 
 Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on demand based on conversational triggers — you don't pay context for skills you aren't using.
 
-**Use cases:** authorized red team engagements, bug bounty triage, security research, CTF preparation, operator training, and methodical attack surface exploration.
+**Use cases:** red team engagements, bug bounty triage, security research, CTF preparation, operator training, and methodical attack surface exploration.
 
-**for our actual research using skills -> https://snailsploit.com**
 ---
 
 ## Quickstart
@@ -35,7 +34,7 @@ Drop a skill into your Claude environment and it behaves like a domain specialis
 ### Claude Skills System (Recommended)
 
 ```bash
-git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red
+git clone https://github.com/arinze1/Claude-Red ~/.claude/skills/claude-red
 ```
 
 Claude auto-loads matching skills based on conversational triggers (e.g., mentioning SQL injection loads `offensive-sqli`).
@@ -43,7 +42,7 @@ Claude auto-loads matching skills based on conversational triggers (e.g., mentio
 To install a single category:
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/SnailSploit/claude-red
+git clone --filter=blob:none --sparse https://github.com/arinze1/Claude-Red
 cd claude-red && git sparse-checkout set Skills/web Skills/active-directory
 ```
 
@@ -366,22 +365,10 @@ Target: ~130 skills across 23+ categories.
 
 Contributions welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the skill template, frontmatter standard, and review process. Focused, single-surface skills are preferred over monolithic overviews.
 
-## License
-
-[MIT](LICENSE) — use freely, attribution appreciated.
-
-## Acknowledgements
-
-- **Author:** [Kai Aizen](https://snailsploit.com) (SnailSploit) — GenAI security research
-- **Original Checklists:** [Sahar Shlichov](https://github.com/sahar042/offensive-checklist) — the offensive checklist collection that many of these skills build on
-- **Community:** Pull requests and feedback that keep the library aligned with the evolving threat landscape
-
 ---
 
 <div align="center">
 
 *Give Claude the right skill and it stops being a chatbot — it becomes an operator.*
-
-[snailsploit.com](https://snailsploit.com) &bull; [GitHub](https://github.com/SnailSploit) &bull; [Research](https://snailsploit.com/research) &bull; [X](https://x.com/SnailSploit)
 
 </div>
