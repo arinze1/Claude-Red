@@ -7,8 +7,7 @@ Thanks for contributing. This guide explains the skill format, the review proces
 1. **One skill, one surface.** Prefer focused skills (`offensive-kerberoasting`) over monolithic overviews (`offensive-active-directory`).
 2. **YAML frontmatter is required.** Skills without it won't load via the Claude Skills system.
 3. **Cite sources.** Every technique should be attributable. Link CVEs, advisories, original research.
-4. **No unauthorized targeting.** Don't include hardcoded victim domains, real customer data, or credentials.
-5. **Use code blocks with language tags.** It's how Claude (and humans) parse them best.
+4. **Use code blocks with language tags.** It's how Claude (and humans) parse them best.
 
 ---
 
@@ -113,28 +112,4 @@ The roadmap in README tracks current splits.
 
 ## Review Process
 
-Pull requests are reviewed for:
-
-- Technical accuracy (does this work? is it current?)
-- Clarity (would a competent operator understand and execute?)
-- Scope (one surface, not three)
-- Attribution (sources cited?)
-- Safety (no real targets, no live secrets, no malicious helpers)
-
-Expect one round of review. Maintainers may request edits before merging.
-
 ---
-
-## What We Won't Accept
-
-- Skills that hardcode real victim infrastructure
-- Tooling that has destructive defaults without warnings
-- Bypasses for vendor-mandated security telemetry without legitimate red team context
-- Content under non-MIT-compatible licenses
-- AI-generated skills without operator review (use Claude to draft, then verify and edit)
-
----
-
-## Questions
-
-Open a GitHub Discussion before a large PR so the maintainers can confirm the direction. For sensitive findings (a leaked credential in an example, etc.), see [SECURITY.md](SECURITY.md).
